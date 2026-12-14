@@ -1,0 +1,7 @@
+2026-12-14 18:08:29,116 - #1 SMP PREEMPT_DYNAMIC Debian 6.12.95-1 (2026-07-04)
+2026-12-14 18:08:29,152 - app.framework: cordova
+2026-12-14 18:08:29,152 - index.html not found.
+See https://volt.build/docs/set_up/#www-and-indexhtml
+2026-12-14 18:08:29,152 - Build failed 1658bfc9-9101-4717-bae4-de8ae3188bba
+2026-12-14 18:08:29,819 - Output: 
+2026-12-14 18:08:29,825 - Uploading voltbuilder.log...

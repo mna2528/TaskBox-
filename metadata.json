@@ -1,0 +1,6 @@
+{
+  "name": "TaskBox",
+  "description": "Local-first Android task manager organized into category and sub-category boxes with color-coded tasks, status tracking, and instant search.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
